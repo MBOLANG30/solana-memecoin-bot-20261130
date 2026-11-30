@@ -1,0 +1,1 @@
+{"description":"Early-rider paper-trading bot for Solana memecoins on a pump.fun replay: buys every new coin as soon as the size cap allows and rides the opening pump with a stop-loss and trailing stop.","license":"MIT","main":"main.ts","name":"solana-memecoin-bot","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
